@@ -1,0 +1,20 @@
+{
+  "name": "toml",
+  "package": "toml",
+  "version": "1.0.0",
+  "title": "مكتبة toml — ملفات TOML للغة APL",
+  "description": "ملفات TOML. كلمات عربية للغة APL تلف حزمة toml.",
+  "entry": "toml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toml"
+}
